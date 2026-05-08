@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>React Basics</title>
+</head>
+<body>
+
+  <div class="js-container"></div>
+
+  <!-- Day.js -->
+  <script src="https://unpkg.com/dayjs/dayjs.min.js"></script>
+
+  <!-- React -->
+  <script src="https://unpkg.com/supersimpledev/react.js"></script>
+  <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+  <!-- Babel -->
+  <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+
+  <script type="text/babel">
+
+    const now = dayjs();
+
+    const container = document.querySelector('.js-container');
+
+    ReactDOM.createRoot(container).render(
+      <p>{now.format('hh:mm:ss a')}</p>
+    );
+
+  </script>
+
+</body>
+</html>
